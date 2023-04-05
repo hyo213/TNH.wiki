@@ -1,5 +1,5 @@
 
-<h1>주요 기능</h1>
+<h1>✈️ Go Travel</h1>
 <h2><a href="https://github.com/deohyunpark/TNH/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-UI-%EB%B0%8F-%EC%84%A4%EB%AA%85">✅ [프로젝트 UI 및 설명]</a></h2>
 
 ![gotravle_main](https://user-images.githubusercontent.com/120771212/229486363-22080d9e-f55d-4001-8417-7abe5fba59a9.jpeg)
