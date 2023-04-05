@@ -9,8 +9,9 @@
 
 <h1>팀원</h1>
 <li>곽효정</li>
-https://github.com/hyo213
+<a href="https://github.com/hyo213">https://github.com/hyo213</a>
 <li>박나라</li>
-https://github.com/nara316
+<a href="https://github.com/nara316">https://github.com/nara316</a>
 <li>박서현</li>
-https://github.com/deohyunpark
+<a href="https://github.com/deohyunpark">https://github.com/deohyunpark</a>
+
